@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  
+}
+
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.input-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #000;
+  outline: none;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #000;
+  background: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.login-btn:hover {
+  background: black;
+  color: white;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+}
+
+.api-error {
+  color: darkred;
+  margin-bottom: 10px;
+}
